@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="30cm" height="18cm" viewBox="837 55 588 354" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g>
+    <rect style="fill: #ffffff" x="837.3" y="55.4276" width="249.3" height="18"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="837.3" y="55.4276" width="249.3" height="18"/>
+    <text font-size="11.2" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="961.95" y="69.4276">bitacora</text>
+    <rect style="fill: #ffffff" x="837.3" y="73.4276" width="249.3" height="116"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="837.3" y="73.4276" width="249.3" height="116"/>
+    <polygon style="fill: #000000" points="840.3,83.4276 842.3,86.4276 844.3,83.4276 842.3,80.4276 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="846.3" y="89.4276">id_bitacora</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1010.3" y="89.4276">INT</text>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="846.3" y1="91.0276" x2="1033.4" y2="91.0276"/>
+    <ellipse style="fill: #000000" cx="842.3" cy="99.4276" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="846.3" y="105.428">id_usuario</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1010.3" y="105.428">INT</text>
+    <ellipse style="fill: #000000" cx="842.3" cy="115.428" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="846.3" y="121.428">modulo</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1010.3" y="121.428">VARCHAR</text>
+    <ellipse style="fill: #000000" cx="842.3" cy="131.428" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="846.3" y="137.428">accion</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1010.3" y="137.428">VARCHAR</text>
+    <ellipse style="fill: #000000" cx="842.3" cy="147.428" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="846.3" y="153.428">descripcion</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1010.3" y="153.428">TEXT</text>
+    <ellipse style="fill: #000000" cx="842.3" cy="163.428" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="846.3" y="169.428">fecha_hora</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1010.3" y="169.428">TIMESTAMP</text>
+    <ellipse style="fill: #000000" cx="842.3" cy="179.428" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="846.3" y="185.428">permisos_id_permisos</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1010.3" y="185.428">INT</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1206.98" y="72.8758" width="195.4" height="18"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1206.98" y="72.8758" width="195.4" height="18"/>
+    <text font-size="11.2" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="1304.68" y="86.8758">permisos</text>
+    <rect style="fill: #ffffff" x="1206.98" y="90.8758" width="195.4" height="100"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1206.98" y="90.8758" width="195.4" height="100"/>
+    <polygon style="fill: #000000" points="1209.98,100.876 1211.98,103.876 1213.98,100.876 1211.98,97.8758 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1215.98" y="106.876">id_permisos</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1341.48" y="106.876">INT</text>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="1215.98" y1="108.476" x2="1364.58" y2="108.476"/>
+    <ellipse style="fill: #000000" cx="1211.98" cy="116.876" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1215.98" y="122.876">nombre_permisos</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1341.48" y="122.876">VARCHAR</text>
+    <ellipse style="fill: #000000" cx="1211.98" cy="132.876" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1215.98" y="138.876">modulo</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1341.48" y="138.876">VARCHAR</text>
+    <ellipse style="fill: #000000" cx="1211.98" cy="148.876" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1215.98" y="154.876">accion</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1341.48" y="154.876">VARCHAR</text>
+    <ellipse style="fill: #000000" cx="1211.98" cy="164.876" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1215.98" y="170.876">descripcion</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1341.48" y="170.876">TEXT</text>
+    <ellipse style="fill: #000000" cx="1211.98" cy="180.876" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1215.98" y="186.876">is_active</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1341.48" y="186.876">TINYINT</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1086.6,115.428 1146.79,115.428 1146.79,132.876 1206.98,132.876 "/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1091.6" y1="120.428" x2="1091.6" y2="110.428"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1096.6" y1="120.428" x2="1096.6" y2="110.428"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1201.98" y1="127.876" x2="1201.98" y2="137.876"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1196.98" y1="127.876" x2="1196.98" y2="137.876"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1206.98" y="209.19" width="164.6" height="18"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1206.98" y="209.19" width="164.6" height="18"/>
+    <text font-size="11.2" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="1289.28" y="223.19">usuarios</text>
+    <rect style="fill: #ffffff" x="1206.98" y="227.19" width="164.6" height="100"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1206.98" y="227.19" width="164.6" height="100"/>
+    <polygon style="fill: #000000" points="1209.98,237.19 1211.98,240.19 1213.98,237.19 1211.98,234.19 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1215.98" y="243.19">usuario_id</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1310.68" y="243.19">INT</text>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="1215.98" y1="244.79" x2="1333.78" y2="244.79"/>
+    <ellipse style="fill: #000000" cx="1211.98" cy="253.19" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1215.98" y="259.19">empleado_id</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1310.68" y="259.19">INT</text>
+    <ellipse style="fill: #000000" cx="1211.98" cy="269.19" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1215.98" y="275.19">email</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1310.68" y="275.19">VARCHAR</text>
+    <ellipse style="fill: #000000" cx="1211.98" cy="285.19" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1215.98" y="291.19">contrasena</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1310.68" y="291.19">VARCHAR</text>
+    <ellipse style="fill: #000000" cx="1211.98" cy="301.19" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1215.98" y="307.19">id_rol</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1310.68" y="307.19">INT</text>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 0.2; stroke: #000000" cx="1211.98" cy="317.19" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1215.98" y="323.19">is_active</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1310.68" y="323.19">TINYINT</text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="919.088" y="225.546" width="149.2" height="18"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="919.088" y="225.546" width="149.2" height="18"/>
+    <text font-size="11.2" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="993.688" y="239.546">rol_usuarios</text>
+    <rect style="fill: #ffffff" x="919.088" y="243.546" width="149.2" height="52"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="919.088" y="243.546" width="149.2" height="52"/>
+    <polygon style="fill: #000000" points="922.088,253.546 924.088,256.546 926.088,253.546 924.088,250.546 "/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="928.088" y="259.546">id_rol</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1007.39" y="259.546">INT</text>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="928.088" y1="261.146" x2="1030.49" y2="261.146"/>
+    <ellipse style="fill: #000000" cx="924.088" cy="269.546" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="928.088" y="275.546">nombre</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1007.39" y="275.546">VARCHAR</text>
+    <ellipse style="fill: #000000" cx="924.088" cy="285.546" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="928.088" y="291.546">is_active</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1007.39" y="291.546">TINYINT</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1068.29,253.546 1137.64,253.546 1137.64,253.19 1206.98,253.19 "/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1073.29" y1="258.546" x2="1073.29" y2="248.546"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1078.29" y1="258.546" x2="1078.29" y2="248.546"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1196.98" y1="253.19" x2="1206.98" y2="258.19"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1196.98" y1="253.19" x2="1206.98" y2="248.19"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1196.98" y1="258.19" x2="1196.98" y2="248.19"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1212.43" y="355.316" width="133.8" height="18"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1212.43" y="355.316" width="133.8" height="18"/>
+    <text font-size="11.2" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="1279.33" y="369.316">rol_permiso</text>
+    <rect style="fill: #ffffff" x="1212.43" y="373.316" width="133.8" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1212.43" y="373.316" width="133.8" height="36"/>
+    <ellipse style="fill: #000000" cx="1217.43" cy="383.316" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1221.43" y="389.316">id_rol</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1316.13" y="389.316">INT</text>
+    <ellipse style="fill: #000000" cx="1217.43" cy="399.316" rx="2" ry="2"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1221.43" y="405.316">id_permisos</text>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1316.13" y="405.316">INT</text>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1068.29,285.546 1114.4,285.546 1114.4,383.316 1212.43,383.316 "/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1073.29" y1="290.546" x2="1073.29" y2="280.546"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1078.29" y1="290.546" x2="1078.29" y2="280.546"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1202.43" y1="383.316" x2="1212.43" y2="388.316"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1202.43" y1="383.316" x2="1212.43" y2="378.316"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1202.43" y1="388.316" x2="1202.43" y2="378.316"/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1402.38,132.876 1424.1,132.876 1424.1,399.316 1346.23,399.316 "/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1407.38" y1="137.876" x2="1407.38" y2="127.876"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1412.38" y1="137.876" x2="1412.38" y2="127.876"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1356.23" y1="399.316" x2="1346.23" y2="394.316"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1356.23" y1="399.316" x2="1346.23" y2="404.316"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1356.23" y1="394.316" x2="1356.23" y2="404.316"/>
+  </g>
+</svg>
